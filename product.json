@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 24.99,
+    "image": "./img/white shirt.jpg",
+    "category": "men"
+  },
+  {
+    "id": 2,
+    "name": "Women's Floral Dress",
+    "price": 49.99,
+    "image": "./img/women dress.jpg",
+    "category": "women"
+  },
+  {
+    "id": 3,
+    "name": "Denim Jacket",
+    "price": 59.99,
+    "image": "./img/Denim jacket.jpg",
+    "category": "men"
+  },
+  {
+    "id": 4,
+    "name": "Summer Shorts",
+    "price": 34.99,
+    "image": "./img/summer shorts.jpg",
+    "category": "women"
+  },
+  {
+    "id": 5,
+    "name": "Kids Hoodie",
+    "price": 29.99,
+    "image": "./img/kids hoddie.jpg",
+    "category": "kids"
+  }
+]
